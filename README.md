@@ -1,24 +1,22 @@
-Overview
-This Angular frontend application provides a user-friendly interface for doctors and healthcare staff to efficiently manage thalassemia patient data. It allows users to view, update, and track patient information and treatment plans by interacting with the backend APIs.
+# Thalassemia Patient Management — Frontend
 
-Technologies Used
-Angular (specify version, e.g., Angular 15)
+Angular web interface for doctors to record and follow thalassemia patients: patient files, transfusions, chelation, hospitalizations and visits, on top of the [.NET backend API](https://github.com/Yacineeeen/thalessemia_backend_mytask).
 
-TypeScript
+Built during my software internship at **Extech Clouds** (Jun – Jul 2024).
 
-RxJS
+## Tech stack
 
-Angular Material (if used)
+Angular 16 · TypeScript · Tailwind CSS 3 · RxJS
 
-HTML5 & CSS3
+## Run it locally
 
-Features
-Responsive UI for easy access on various devices
+```bash
+npm install
+ng serve          # http://localhost:4200, expects the backend API running
+```
 
-Patient data visualization and management
+> ✏️ **To fill in:** the application source (`src/` isn't in this repository yet) and 2–3 screenshots.
 
-Treatment tracking and update forms
+## Author
 
-Integration with backend APIs for real-time data sync
-
-User authentication and role-based access control
+**Mohamed Yassine Abidi** — [GitHub](https://github.com/Yacineeeen) · [LinkedIn](https://www.linkedin.com/in/mohamed-yassine-abidi/)
